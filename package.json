@@ -1,0 +1,42 @@
+{
+  "name": "beforwardautozieher",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "pkg": {
+    "scripts": [
+      "app.js",
+      "path10.js",
+      "filePath.js",
+      "t2.extends.js",
+      "path11.js"
+    ],
+    "assets": [
+      ".env",
+      "cookies.json"
+    ]
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "nodemon": "^3.1.4",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.4.1",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "inquirer": "^12.5.2",
+    "node-fetch": "^2.7.0",
+    "playwright": "^1.52.0",
+    "puppeteer": "^22.13.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
